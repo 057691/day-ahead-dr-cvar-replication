@@ -1,0 +1,45 @@
+{
+  "zone": "N.Y.C.",
+  "time_zone": "America/New_York",
+  "day_ahead_cutoff": "04:45 on the previous local day",
+  "training_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "selection_year": 2024,
+  "replay_year": 2025,
+  "proxy_configuration": {
+    "baseline_quantile": 0.2,
+    "ratio_scale": 1.0,
+    "blend_weight": null,
+    "ols_variant": "full",
+    "load_model_spec": "full",
+    "response_smoother_spec": "full"
+  },
+  "selected_scenario_model": {
+    "family": "gumbel",
+    "window_days": 15,
+    "n_draws": 100,
+    "representatives": 24,
+    "selection_ready_at": "2025-01-02T11:00:00+00:00",
+    "selection_mode": "validation_energy_score"
+  },
+  "case": {
+    "day": "2025-08-20",
+    "seed": 20260329,
+    "energy_budget_fraction": 0.5,
+    "array_sha256": {
+      "A": "67a4bebe613f471379331c76116e1d1b11640e045c0d5c282670fef182fe4580",
+      "w": "32f3132dca41279e1354b63bfc3821c2554870bf7b4c4ec05767da9d3a83629c",
+      "stress": "257529b9e47f21e33932ad2d8bff0d3f71aa2f4f58e1514e7b41dc1f8febcc1e"
+    }
+  },
+  "fit_environment": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.16.3"
+  }
+}

@@ -1,0 +1,3 @@
+-r figures.txt
+pvlib==0.15.0
+requests==2.32.5

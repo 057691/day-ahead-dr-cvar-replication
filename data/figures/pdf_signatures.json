@@ -1,0 +1,204 @@
+{
+  "EN": {
+    "Fig01_workflow.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        504.5669,
+        405.3543
+      ],
+      "content": "0277169cec43a3ac74b57d9afaf62be8fbeb50daf333ba98090a81c924d96713",
+      "text": "b31e6f7d9504de70351eb4677b0a5e78f7901eee4d1809e28b0063ccc256810a",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig02_operating_conditions.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        522.0,
+        219.6
+      ],
+      "content": "5e43ba2147121686deba343901d2153390e9e6f25a5ff6e298cac3f01ea84451",
+      "text": "c3d246aa398d99d3d9ba4ad583bee076fd0129371205c34d7d30dab1cf5ceee0",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig03_joint_upper_tails.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        410.4
+      ],
+      "content": "e84f727cf2618fbdc955950d85ad3e5adce917afbdefe65eb2f8a1d7fab781aa",
+      "text": "4e52defa6e504a65b392b57a93a1395dba75d5174d4ecda41047b1fae41ada74",
+      "objects": "9aa18f30f96f7e7d7b070798583d98cc18a2e473e0c0898bb8b3d48fdffed134"
+    },
+    "Fig04_scenario_reduction.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        422.3622047244
+      ],
+      "content": "4cfab7dc8eaf5b172a91d014c58c35894156f045f1677cdbd80a9b93a231ce48",
+      "text": "53eccd645197a4b2333c383a2b8ea5271e8bedcb31572ad0bfd0495083231512",
+      "objects": "4d1586d48fbad58a9142eef6d75d21a0148f4128ab0fcd1985afe1575185f843"
+    },
+    "Fig05_proxy_loss_tails.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        249.4488188976
+      ],
+      "content": "f0c1389f2ef5cca89ea03e89ad46b595bb9d689f61e0dacb2204f478f183e950",
+      "text": "c2d1b60bd5f64da8e98daa9b766992f9ec549fcc652896e53d55db023f925624",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig06_intraday_allocation.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        549.9212598425
+      ],
+      "content": "91891c66c7f95906465181ca09627d51c09f74176c90802c70434f46a9a828bb",
+      "text": "53e85a5d1adb02f0f3db45dcc2721efa9400c1e998442f4424c55058d0aaa8aa",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig07_hourly_delivery_counts.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        246.6141732283
+      ],
+      "content": "a7e542e6491734195c96a8c40d8697b379d2e1bdbab60c7e42183e09b0e3b8f9",
+      "text": "5aa9a4e4b5066bebf579ae6a6ea23ecf0ab03e8d1e71ac8911d599c2cd114ec9",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig08_seasonal_load.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        519.12,
+        322.07999
+      ],
+      "content": "52b18433885ba67a6c568b740ba66a1e34a1de5b93b06e40637dfaab7184b685",
+      "text": "d91d324d866999ddd9a5e300ecdc6b906cac2f7d31327ddfc45a23eda6cbdbaf",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig09_peak_delivery_decomposition.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        339.96
+      ],
+      "content": "4e0df9850cdfee02009f3fcf4237a45ba7b3aace34232746068c6b5a0dadce7a",
+      "text": "7af3e595a3a470bd455c89192f93a450826aaf3ed825cdebd5be0828f6b6591f",
+      "objects": "315ba798da90e2062d582ee8afa8a1e77a07acddbdd434529f1514319c418c5e"
+    }
+  },
+  "ZH": {
+    "Fig01_workflow.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        504.5669,
+        405.3543
+      ],
+      "content": "826657d4efa7dbf60ba3fdc2746e1e506a99ae7488c2ea49588e9a4d13d60e66",
+      "text": "8e4a3654db5cc28585976d0846ae21d296535f3559a4e694ab223cb24e4ca5b5",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig02_operating_conditions.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        522.0,
+        219.6
+      ],
+      "content": "bd54afe4a709adc59908aae7dc8574f84d7a39e5d404100caa6b8f0665149250",
+      "text": "199791761af4b93c03d5eb7eb86c7cfadae937cf122c07406da4c304bbb192b6",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig03_joint_upper_tails.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        410.4
+      ],
+      "content": "5d58dff57d0b8c7c0def5516a1d3899da320493a7b05b21248d729a238d89869",
+      "text": "575a8e50a9ff56f68b8c7da82c89ff04018daba9f218d3be20a3c4a1f00b5751",
+      "objects": "9aa18f30f96f7e7d7b070798583d98cc18a2e473e0c0898bb8b3d48fdffed134"
+    },
+    "Fig04_scenario_reduction.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        422.3622047244
+      ],
+      "content": "6637d423c19825bbb29332f929d600e486cc0e0c4002ee7404bb8bd98e224e7e",
+      "text": "eb8bc899714ce20185f951e2e32765463cc411b8878ea7a66b5f289af9099244",
+      "objects": "4d1586d48fbad58a9142eef6d75d21a0148f4128ab0fcd1985afe1575185f843"
+    },
+    "Fig05_proxy_loss_tails.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        249.4488188976
+      ],
+      "content": "4cc632c1e0010d6a11bd455c22286fb8ed9bb3242413985536293f9ef95bcfcc",
+      "text": "20cba1c276e3b4dc9cb4c14cf0e9290f84aea749a9f3d27da55b4c932f8ec2d4",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig06_intraday_allocation.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        549.9212598425
+      ],
+      "content": "14edef91efb45fa3c99ca53515eb49f51f0d8d37079d332e0e54f075e63d4f95",
+      "text": "c0bff3edc3cb15bd285bd0827aea266b11b6c49bb70188ee8e963297818404dd",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig07_hourly_delivery_counts.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        246.6141732283
+      ],
+      "content": "6337e61fc3ccec7988a327461bf5b33418f58e35b6ccc53b2fac38903f095c71",
+      "text": "b60349a19430383239b025ac9d9c91a79372b0e0f17e9d4f537f5a06646c0630",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig08_seasonal_load.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        519.12,
+        322.07999
+      ],
+      "content": "70d0d214dd9ae8e74240fc201ca3e6c322b1ad0f3a4f204556330b413e6790a3",
+      "text": "5ddacee26a3b72b3b52288c65d807f8d4bd21a134edf3902cc936571ee02a9e2",
+      "objects": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "Fig09_peak_delivery_decomposition.pdf": {
+      "page_points": [
+        0.0,
+        0.0,
+        538.5826771654,
+        339.96
+      ],
+      "content": "7ca427aafdffb375d88a0832ef3721724936a67ab382b6c799438b256e8fdeaa",
+      "text": "cbdee283344e662e238da5ecffeef4d0d674dc667f71675bd80917bc3d33ee20",
+      "objects": "315ba798da90e2062d582ee8afa8a1e77a07acddbdd434529f1514319c418c5e"
+    }
+  }
+}

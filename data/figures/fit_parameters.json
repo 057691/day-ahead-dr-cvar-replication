@@ -1,0 +1,38 @@
+{
+  "fits": {
+    "independence": {
+      "status": "ok",
+      "params": {},
+      "train_mean_log_density": 0.0
+    },
+    "gaussian": {
+      "status": "ok",
+      "params": {
+        "rho": 0.08953992811482608
+      },
+      "train_mean_log_density": 0.0031589065144111404
+    },
+    "student_t": {
+      "status": "ok",
+      "params": {
+        "rho": 0.08953992811482608,
+        "nu": 32.45120471785321
+      },
+      "train_mean_log_density": 0.003597502948238757
+    },
+    "clayton": {
+      "status": "ok",
+      "params": {
+        "theta": 0.1210692181849919
+      },
+      "train_mean_log_density": 0.0009778928675991
+    },
+    "gumbel": {
+      "status": "ok",
+      "params": {
+        "theta": 1.0605346090924959
+      },
+      "train_mean_log_density": 0.003167230046297757
+    }
+  }
+}

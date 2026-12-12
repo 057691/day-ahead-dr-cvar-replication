@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="117.81702mm" viewBox="0 0 1415 911"><defs><pattern id="partial" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#FBF8F3" /><line x1="0" x2="0" y1="0" y2="9" stroke="#B9A58C" stroke-width="2" /></pattern></defs><style>
+    text { font-family: "Microsoft YaHei", Arial, sans-serif; fill: #202020; }
+    .tick { font-size: 25px; }
+    .axis-label { font-size: 25px; }
+    .panel-title { font-size: 27px; font-weight: 700; }
+    .panel-letter { font-size: 29px; font-weight: 700; }
+    .legend { font-size: 25px; }
+    .annotation { font-size: 19px; fill: #C84A55; }
+   .panel-title{font-weight:500;font-size:26px}.panel-letter{font-weight:600;font-size:27px}.legend{font-size:23px}</style>
+<rect x="0" y="0" width="1415" height="911" fill="white" /><g transform="translate(-58,-144)"><rect x="597.4347826086956" y="262" width="128.2608695652174" height="324" fill="#EEE5D7" /><rect x="520.4782608695652" y="262" width="76.95652173913044" height="324" fill="url(#partial)" /><rect x="725.695652173913" y="262" width="25.652173913043477" height="324" fill="url(#partial)" /><line x1="187" y1="586" x2="777" y2="586" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="586" x2="187" y2="586" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="593" text-anchor="end">3.5</text>
+<line x1="187" y1="521.2" x2="777" y2="521.2" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="521.2" x2="187" y2="521.2" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="528.2" text-anchor="end">4.0</text>
+<line x1="187" y1="456.4" x2="777" y2="456.4" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="456.4" x2="187" y2="456.4" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="463.4" text-anchor="end">4.5</text>
+<line x1="187" y1="391.6" x2="777" y2="391.6" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="391.6" x2="187" y2="391.6" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="398.6" text-anchor="end">5.0</text>
+<line x1="187" y1="326.8" x2="777" y2="326.8" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="326.8" x2="187" y2="326.8" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="333.8" text-anchor="end">5.5</text>
+<line x1="187" y1="262" x2="777" y2="262" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="262" x2="187" y2="262" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="269" text-anchor="end">6.0</text>
+<rect x="187" y="262" width="590" height="324" fill="none" stroke="#202020" stroke-width="1.8" />
+<path d="" fill="none" stroke="#202020" stroke-width="3.2" stroke-dasharray="10 5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="none" stroke="#456F89" stroke-width="3" stroke-dasharray="15 5" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#347C78" stroke-width="3" stroke-dasharray="11 4 2 4" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#C84A55" stroke-width="4" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<text class="panel-letter" x="188" y="248">a</text>
+<text class="panel-title" x="482" y="248" text-anchor="middle">Spring (89 days)</text>
+<line x1="187.0" x2="187.0" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="289.6086956521739" x2="289.6086956521739" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="392.2173913043478" x2="392.2173913043478" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="494.82608695652175" x2="494.82608695652175" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="597.4347826086956" x2="597.4347826086956" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="700.0434782608696" x2="700.0434782608696" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="777.0" x2="777.0" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /></g><g transform="translate(-137,-144)"><rect x="1265.4782608695652" y="262" width="205.2173913043478" height="324" fill="#EEE5D7" /><line x1="932" y1="586" x2="1522" y2="586" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="586" x2="932" y2="586" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="593" text-anchor="end">5.0</text>
+<line x1="932" y1="532" x2="1522" y2="532" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="532" x2="932" y2="532" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="539" text-anchor="end">5.5</text>
+<line x1="932" y1="478" x2="1522" y2="478" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="478" x2="932" y2="478" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="485" text-anchor="end">6.0</text>
+<line x1="932" y1="424" x2="1522" y2="424" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="424" x2="932" y2="424" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="431" text-anchor="end">6.5</text>
+<line x1="932" y1="370" x2="1522" y2="370" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="370" x2="932" y2="370" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="377" text-anchor="end">7.0</text>
+<line x1="932" y1="316" x2="1522" y2="316" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="316" x2="932" y2="316" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="323" text-anchor="end">7.5</text>
+<line x1="932" y1="262" x2="1522" y2="262" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="262" x2="932" y2="262" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="269" text-anchor="end">8.0</text>
+<rect x="932" y="262" width="590" height="324" fill="none" stroke="#202020" stroke-width="1.8" />
+<path d="" fill="none" stroke="#202020" stroke-width="3.2" stroke-dasharray="10 5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="none" stroke="#456F89" stroke-width="3" stroke-dasharray="15 5" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#347C78" stroke-width="3" stroke-dasharray="11 4 2 4" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#C84A55" stroke-width="4" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<text class="panel-letter" x="933" y="248">b</text>
+<text class="panel-title" x="1227" y="248" text-anchor="middle">Summer (92 days)</text>
+<line x1="932.0" x2="932.0" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1034.608695652174" x2="1034.608695652174" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1137.2173913043478" x2="1137.2173913043478" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1239.8260869565217" x2="1239.8260869565217" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1342.4347826086955" x2="1342.4347826086955" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1445.0434782608695" x2="1445.0434782608695" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /><line x1="1522.0" x2="1522.0" y1="586" y2="593" stroke="#202020" stroke-width="1.8" /></g><g transform="translate(-58,-258)"><rect x="597.4347826086956" y="762" width="128.2608695652174" height="324" fill="#EEE5D7" /><rect x="520.4782608695652" y="762" width="76.95652173913044" height="324" fill="url(#partial)" /><rect x="725.695652173913" y="762" width="25.652173913043477" height="324" fill="url(#partial)" /><line x1="187" y1="1086" x2="777" y2="1086" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="1086" x2="187" y2="1086" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="1093" text-anchor="end">4.0</text>
+<line x1="187" y1="1021.2" x2="777" y2="1021.2" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="1021.2" x2="187" y2="1021.2" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="1028.2" text-anchor="end">4.5</text>
+<line x1="187" y1="956.4" x2="777" y2="956.4" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="956.4" x2="187" y2="956.4" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="963.4" text-anchor="end">5.0</text>
+<line x1="187" y1="891.6" x2="777" y2="891.6" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="891.6" x2="187" y2="891.6" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="898.6" text-anchor="end">5.5</text>
+<line x1="187" y1="826.8" x2="777" y2="826.8" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="826.8" x2="187" y2="826.8" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="833.8" text-anchor="end">6.0</text>
+<line x1="187" y1="762" x2="777" y2="762" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="179" y1="762" x2="187" y2="762" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="173" y="769" text-anchor="end">6.5</text>
+<rect x="187" y="762" width="590" height="324" fill="none" stroke="#202020" stroke-width="1.8" />
+<path d="" fill="none" stroke="#202020" stroke-width="3.2" stroke-dasharray="10 5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="none" stroke="#456F89" stroke-width="3" stroke-dasharray="15 5" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#347C78" stroke-width="3" stroke-dasharray="11 4 2 4" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#C84A55" stroke-width="4" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<text class="panel-letter" x="188" y="748">c</text>
+<text class="panel-title" x="482" y="748" text-anchor="middle">Autumn (90 days)</text>
+<line x1="187.0" x2="187.0" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="187.0" y="1116" text-anchor="middle" class="tick">0</text><line x1="289.6086956521739" x2="289.6086956521739" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="289.6086956521739" y="1116" text-anchor="middle" class="tick">4</text><line x1="392.2173913043478" x2="392.2173913043478" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="392.2173913043478" y="1116" text-anchor="middle" class="tick">8</text><line x1="494.82608695652175" x2="494.82608695652175" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="494.82608695652175" y="1116" text-anchor="middle" class="tick">12</text><line x1="597.4347826086956" x2="597.4347826086956" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="597.4347826086956" y="1116" text-anchor="middle" class="tick">16</text><line x1="700.0434782608696" x2="700.0434782608696" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="700.0434782608696" y="1116" text-anchor="middle" class="tick">20</text><line x1="777.0" x2="777.0" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="777.0" y="1116" text-anchor="middle" class="tick">23</text></g><g transform="translate(-137,-258)"><rect x="1342.4347826086955" y="762" width="153.91304347826087" height="324" fill="#EEE5D7" /><line x1="932" y1="1086" x2="1522" y2="1086" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="1086" x2="932" y2="1086" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="1093" text-anchor="end">4.0</text>
+<line x1="932" y1="1032" x2="1522" y2="1032" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="1032" x2="932" y2="1032" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="1039" text-anchor="end">4.5</text>
+<line x1="932" y1="978" x2="1522" y2="978" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="978" x2="932" y2="978" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="985" text-anchor="end">5.0</text>
+<line x1="932" y1="924" x2="1522" y2="924" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="924" x2="932" y2="924" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="931" text-anchor="end">5.5</text>
+<line x1="932" y1="870" x2="1522" y2="870" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="870" x2="932" y2="870" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="877" text-anchor="end">6.0</text>
+<line x1="932" y1="816" x2="1522" y2="816" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="816" x2="932" y2="816" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="823" text-anchor="end">6.5</text>
+<line x1="932" y1="762" x2="1522" y2="762" stroke="#D4DADF" stroke-width="1.2" stroke-dasharray="4 4" />
+<line x1="924" y1="762" x2="932" y2="762" stroke="#202020" stroke-width="1.8" />
+<text class="tick" x="918" y="769" text-anchor="end">7.0</text>
+<rect x="932" y="762" width="590" height="324" fill="none" stroke="#202020" stroke-width="1.8" />
+<path d="" fill="none" stroke="#202020" stroke-width="3.2" stroke-dasharray="10 5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="none" stroke="#456F89" stroke-width="3" stroke-dasharray="15 5" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#347C78" stroke-width="3" stroke-dasharray="11 4 2 4" stroke-linejoin="round" stroke-linecap="round" /><path d="" fill="none" stroke="#C84A55" stroke-width="4" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<path d="" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" />
+<text class="panel-letter" x="933" y="748">d</text>
+<text class="panel-title" x="1227" y="748" text-anchor="middle">Winter (83 days)</text>
+<line x1="932.0" x2="932.0" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="932.0" y="1116" text-anchor="middle" class="tick">0</text><line x1="1034.608695652174" x2="1034.608695652174" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1034.608695652174" y="1116" text-anchor="middle" class="tick">4</text><line x1="1137.2173913043478" x2="1137.2173913043478" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1137.2173913043478" y="1116" text-anchor="middle" class="tick">8</text><line x1="1239.8260869565217" x2="1239.8260869565217" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1239.8260869565217" y="1116" text-anchor="middle" class="tick">12</text><line x1="1342.4347826086955" x2="1342.4347826086955" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1342.4347826086955" y="1116" text-anchor="middle" class="tick">16</text><line x1="1445.0434782608695" x2="1445.0434782608695" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1445.0434782608695" y="1116" text-anchor="middle" class="tick">20</text><line x1="1522.0" x2="1522.0" y1="1086" y2="1093" stroke="#202020" stroke-width="1.8" /><text x="1522.0" y="1116" text-anchor="middle" class="tick">23</text></g><text x="757" y="895" text-anchor="middle" class="axis-label">Hour of day (New York local time)</text><text x="0" y="0" text-anchor="middle" class="axis-label" transform="translate(27,473) rotate(-90)">Load (GW)</text><text x="551" y="30" text-anchor="start" class="legend" transform="translate(5,0)">DR-CVaR</text><line x1="369" x2="410" y1="23" y2="23" stroke="#202020" stroke-width="3.2" stroke-dasharray="10 5" stroke-linecap="round" transform="translate(-52,0)" /><text x="419" y="30" text-anchor="start" class="legend" transform="translate(-52,0)">Observed load</text><line x1="677" x2="718" y1="23" y2="23" stroke="#456F89" stroke-width="3" stroke-dasharray="15 5" stroke-linecap="round" /><text x="727" y="30" text-anchor="start" class="legend">50%</text><line x1="808" x2="849" y1="23" y2="23" stroke="#347C78" stroke-width="3" stroke-dasharray="11 4 2 4" stroke-linecap="round" /><text x="858" y="30" text-anchor="start" class="legend">75%</text><line x1="939" x2="980" y1="23" y2="23" stroke="#C84A55" stroke-width="4" stroke-linecap="round" /><path d="M 959.5 18.5 l 4.5 4.5 -4.5 4.5 -4.5 -4.5 Z" fill="#C84A55" stroke="#C84A55" stroke-width="1.2" /><text x="989" y="30" text-anchor="start" class="legend">100%</text><rect x="507" y="47" width="32" height="17" fill="#EEE5D7" stroke="#BAAB9E" stroke-width="1" transform="translate(-97,0)" /><text x="549" y="64" text-anchor="start" class="legend" transform="translate(-97,0)">Peak hours on all days</text><rect x="724" y="47" width="32" height="17" fill="url(#partial)" stroke="#BAAB9E" stroke-width="1" transform="translate(-8,0)" /><text x="766" y="64" text-anchor="start" class="legend" transform="translate(-8,0)">Peak hours on some days</text></svg>

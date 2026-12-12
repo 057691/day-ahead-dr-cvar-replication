@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "registered_days": 354,
+  "seeds": [
+    20260326,
+    20260327,
+    20260328,
+    20260329,
+    20260330
+  ],
+  "tracks": [
+    "K24_50",
+    "K24_60",
+    "K24_70",
+    "K24_75",
+    "K24_80",
+    "K24_85",
+    "K24_90",
+    "K24_100"
+  ],
+  "methods": {
+    "DR-CVaR": {
+      "beta": 0.95,
+      "gamma": 0.5,
+      "eta": 0.05,
+      "equal_commitment": null
+    },
+    "SO-CVaR": {
+      "beta": 0.95,
+      "gamma": 0.5,
+      "eta": 0.0,
+      "equal_commitment": null
+    },
+    "DR-Expectation": {
+      "beta": 0.95,
+      "gamma": 0.0,
+      "eta": 0.05,
+      "equal_commitment": null
+    },
+    "SO-Expectation": {
+      "beta": 0.95,
+      "gamma": 0.0,
+      "eta": 0.0,
+      "equal_commitment": null
+    }
+  },
+  "selection": {
+    "K": 24,
+    "selection_limit_seconds": 120,
+    "solver_threads": 1
+  },
+  "solver": {
+    "backend": "gurobi",
+    "coefficients": [
+      1.0,
+      0.25,
+      0.5
+    ],
+    "max_cuts": 100,
+    "gap_abs": 1e-06,
+    "gap_rel": 1e-07,
+    "time_limit_s": 80.0
+  },
+  "interval_hours": 1.0,
+  "fidelity": {
+    "risk_fraction": 0.01,
+    "near_zero_absolute": 1.0,
+    "width_fraction": 0.1,
+    "hourly_fraction": 0.05,
+    "energy_fraction": 0.02
+  },
+  "tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-12
+  }
+}
